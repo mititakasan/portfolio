@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>坂口道生｜ハードもWebも、作って確かめる</title>
+<meta name="description" content="神山まるごと高専1年、坂口道生のポートフォリオ。田んぼの水位センサー、粉の詰まりを聞く研究、Webアプリなど。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="坂口道生">
+<meta property="og:description" content="図面から、動くところまで。作ったものと、いま作っているもの。">
+<meta property="og:image" content="https://mititakasan.github.io/portfolio/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d4650">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/real.webp" imagesrcset="img/real-900.webp 900w, img/real.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+
+<header class="hero">
+  <div class="compare" id="compare">
+    <img src="img/real.webp" srcset="img/real-900.webp 900w, img/real.webp 1600w" sizes="100vw" width="1600" height="1120" alt="ロボットコートの3D。球をよける小さなロボットと、金魚をすくうロボットがいる" fetchpriority="high">
+    <img class="plan" src="img/plan.webp" srcset="img/plan-900.webp 900w, img/plan.webp 1600w" sizes="100vw" width="1600" height="1120" alt="">
+    <span class="handle" aria-hidden="true"></span>
+    <input id="split" type="range" min="0" max="100" value="50" aria-label="図面と完成形の見える割合">
+  </div>
+  <div class="hero-text">
+    <h1>坂口道生</h1>
+    <p>作ってみないと気がすまない高専生です。</p>
+  </div>
+  <p class="word word-plan" aria-hidden="true">考えて、</p>
+  <p class="word word-real" aria-hidden="true">動かす。</p>
+</header>
+
+<div class="page">
+  <aside>
+    <nav aria-label="ページ内">
+      <a href="#about">こんにちは</a>
+      <a href="#work">作っているもの</a>
+      <a href="#before">これまで</a>
+      <a href="#together">いっしょに作る</a>
+      <a href="#contact">連絡先</a>
+    </nav>
+    <a class="drive" href="3d/">
+      <img src="img/world.webp" width="960" height="600" alt="" loading="lazy">
+      <span><strong>車で走り回る</strong>3D版もあります</span>
+    </a>
+  </aside>
+
+  <main id="main">
+    <section id="about">
+      <h2>こんにちは</h2>
+      <p>神山まるごと高専の1年生です。</p>
+      <p>ものを作り始めたのは小1の頃。ショベルカーの仕組みが知りたくて図鑑を読み込み、ペットボトルキャップを運ぶロボットにしました。小5では金魚すくいのロボットを作って、NHK小学生ロボコンで準優勝。ポイを大きくしたのがよかったんだと思います。</p>
+      <p>その後もロボコンにはちょくちょく出たり、国内や海外のチームの相談に乗ったり。最近は、田んぼの水位を測ったり、粉の詰まりを振動で調べたりしています。たまにWebも作ります。</p>
+    </section>
+
+    <section id="work">
+      <h2>作っているもの</h2>
+
+      <article>
+        <img src="img/farx.webp" width="960" height="600" alt="3D版の田んぼ。稲のあいだに水位センサーが立っている" loading="lazy">
+        <div>
+          <h3>FARX</h3>
+          <p class="state">友だちと2人で開発中</p>
+          <p>田んぼの水、減ってないかな。を見に行かなくていいようにしたくて、離れた場所から水位がわかるセンサーを作っています。学内のピッチで、応援してもらえることになりました。外の田んぼで動かすのは、これからです。</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img/flowskin.webp" width="960" height="600" alt="3D版の工場。粉を入れる大きなホッパーが3つ並んでいる" loading="lazy">
+        <div>
+          <h3>FlowSkin</h3>
+          <p class="state">DCON2027に挑戦中</p>
+          <p>工場の粉は、入れ物の中で詰まっても外から見えません。それなら壁に聞いてみよう、と振動から詰まりを推定する試みです。一次は通りました。</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img/support-1.webp" width="960" height="600" alt="入居者からの問い合わせが一覧になった管理画面。名前と物件は架空" loading="lazy">
+        <div>
+          <h3>入居者サポート</h3>
+          <p class="state">Webアプリの試作</p>
+          <p>LINEも電話もWebも、問い合わせをひとつの画面に。スタッフが返事を考えるとき、AIが対応の案を出します。決めるのは人です。</p>
+          <p class="note">画面の名前と物件は、すべて架空です。</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img/reparts.webp" width="960" height="600" alt="RE:PARTSの画面。手持ちの部品から作れるものの候補が並んでいる" loading="lazy">
+        <div>
+          <h3>RE:PARTS</h3>
+          <p class="state">Webアプリ</p>
+          <p>引き出しに余った電子部品で、何が作れるか。電圧や信号の相性を調べて、作れるものを逆から探します。候補を実際に組んで確かめるのは、これからです。</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img/robot.webp" width="960" height="600" alt="3D版のロボットコートにいる、赤い小さなロボット" loading="lazy">
+        <div>
+          <h3>ロボット</h3>
+          <p class="state">ロボコンのチーム</p>
+          <p>チームでロボットを作っています。僕はCADの係。画面で組んだ部品が、本物になって動くとうれしいです。</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="before">
+      <h2>これまで</h2>
+      <dl>
+        <div><dt>小1</dt><dd>ロボット、はじめる。</dd></div>
+        <div><dt>小2</dt><dd>ペットボトルのキャップを運ぶロボット。</dd></div>
+        <div><dt>小5</dt><dd>金魚すくいロボ。NHK小学生ロボコン、決勝まで行けました。（準優勝） <a href="https://www.cemedine.co.jp/cemedine_reports/robocon-syogaku2021-programming.html" rel="noopener">大会のレポート</a></dd></div>
+        <div><dt>そのあと</dt><dd>ロボコンいろいろ。ときどき、国内や海外のチームのメンター。</dd></div>
+        <div><dt>2026</dt><dd>神山まるごと高専へ。声で跳ぶゲーム <a href="https://github.com/mititakasan/jump-kun" rel="noopener">jump-kun</a> や、水やりを考える <a href="https://github.com/mititakasan/mizumind-nextstep-2026" rel="noopener">MizuMind</a> も作りました。</dd></div>
+      </dl>
+    </section>
+
+    <section id="together">
+      <h2>いっしょに作る</h2>
+      <p>学生の制作チーム <strong>CHAMELEON WORKS</strong> を準備しています。まだ形になっていない相談でも大丈夫です。話を聞いて、まず小さく動くものを作るところから始めます。</p>
+      <ul>
+        <li><strong>サイトとWebアプリ</strong>見た目を考えるところから、動くところまで。</li>
+        <li><strong>センサーや小さな機械</strong>現場で試すための、最初の1台。</li>
+        <li><strong>触れる3D</strong>この<a href="3d/">車のページ</a>のような、遊べる見せ方。</li>
+      </ul>
+      <p>もうひとつ、<strong>TEtoa</strong> では、技術の会社の仕事の面白さを同世代に伝える方法を探しています。いまは、会社の方に話を聞きながら課題を確かめている段階です。</p>
+    </section>
+
+    <section id="contact">
+      <h2>連絡先</h2>
+      <p>相談でも、感想でも、ロボットの話でも。</p>
+      <p>GitHubの<a href="https://github.com/mititakasan/portfolio/issues/new" rel="noopener">メッセージ欄</a>から声をかけてください。書いた内容は誰でも読めるので、連絡先や社外秘のことは書かないでください。</p>
+      <p><a href="https://github.com/mititakasan" rel="noopener">GitHubのプロフィール</a></p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p>坂口道生　<a href="3d/">3D版で走り回る</a></p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
